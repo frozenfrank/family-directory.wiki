@@ -1,9 +1,5 @@
-Welcome to the family-directory wiki!
-
-This is a non-profit endeavor to help large large families stay in touch with another and connect with their shared roots.
-
 ## Vision
-Create suites of tools
+Create a non-profit endeavor to help large large families stay in touch with another and connect with their shared roots.
 
 ## Use Cases
 * Schedule a family reunion or other family event
