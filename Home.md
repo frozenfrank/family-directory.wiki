@@ -39,6 +39,7 @@ Create a non-profit endeavor to help large large families stay in touch with ano
     * Individual subscribers choose which events to include (marriages, 
 * Map view of family households, including filters
     * Detail view of household includes list of members known here, contact information, and photos of the family
+    * Options to include other items on map: memories, events (marriages, births, residences, etc)
 
 ## Monetization
 * Offer "Event Planning Package" with additional features
