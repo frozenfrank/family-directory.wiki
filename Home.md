@@ -49,12 +49,14 @@ Create a non-profit endeavor to help large large families stay in touch with ano
     * Currently, Tucker has to get everyone's information
     * Having a public link to contribute your personal information, with moderated access to join and view the information
 * Automation platform integration (zapier, etc...)
+* Automated annual messages prompt families to update information
+    * Happy Birthday! We have this information on file for you. Would you like to update it?
 
 ## Monetization
 * Offer "Event Planning Package" with additional features
     * Targeted at family trusts which have money available and need to coordinate efforts across many individuals
     * Does Family Reunion software exist?
-* Advertising and referrals to product companies (after.com, local mortuaries, event planners, venues, etc...)
+* Advertising and affiliate referrals to product companies (after.com, local mortuaries, event planners, venues, etc...)
 
 ## References/Prior Art
 * [myevent.com](https://myevent.com/family-reunions/family-reunion-platform)
