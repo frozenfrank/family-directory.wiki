@@ -61,7 +61,7 @@ Create a non-profit endeavor to help large large families stay in touch with ano
 ## References/Prior Art
 * [myevent.com](https://myevent.com/family-reunions/family-reunion-platform)
 * [reunacy.com](https://reunacy.com/)
-* [familyreunions.com](https://www.familyreunions.com/)
+* [familyreunions.com](https://www.familyreunions.com/family-reunion-timeline/)
 * [questevents.com](https://questevents.com/blogs/the-latest-from-quest/family-reunion-event-planning-made-easy)
 * [gatheringplus.com](https://gatheringsplus.com/family-reunions/)
 * [familytreemagazine.com](https://familytreemagazine.com/reunions/online-tools-for-family-reunion/)
@@ -73,3 +73,7 @@ Create a non-profit endeavor to help large large families stay in touch with ano
 * [signupgenius.com](https://www.signupgenius.com/)
 * [amazingreunion.com](https://amazingreunion.com/)
 * [vacationisms.com](https://vacationisms.com/services/family-reunion-travel-agency/)
+* familydirectory.org
+* [Family Directory GitHub](https://github.com/Kapral67/FamilyDirectory)
+* [aarp.org](https://www.aarp.org/family-relationships/tools-for-event-planning/)
+* [capterra.com](https://www.capterra.com/sem-compare/event-management-software/)
