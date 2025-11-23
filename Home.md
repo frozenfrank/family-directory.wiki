@@ -73,7 +73,7 @@ Create a non-profit endeavor to help large large families stay in touch with ano
 * [signupgenius.com](https://www.signupgenius.com/)
 * [amazingreunion.com](https://amazingreunion.com/)
 * [vacationisms.com](https://vacationisms.com/services/family-reunion-travel-agency/)
-* familydirectory.org
+* [familydirectory.org](https://familydirectory.org/)
 * [Family Directory GitHub](https://github.com/Kapral67/FamilyDirectory)
 * [aarp.org](https://www.aarp.org/family-relationships/tools-for-event-planning/)
 * [capterra.com](https://www.capterra.com/sem-compare/event-management-software/)
