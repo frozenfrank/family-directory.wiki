@@ -34,7 +34,7 @@ Create a non-profit endeavor to help large large families stay in touch with ano
 ## Features
 * Support for multiple backing trees (Family Search, Ancestry, etc...)
     * Merge data from multiple Family Groups
-* Store and maintain contact information for family members (phone, email, WhatsApp, etc...)
+* Store and maintain contact information for family members (phone, email, WhatsApp, social media links, etc...)
 * Export iCal personalized feeds of special dates
     * Include links to memories and/or short stories of the individuals in the calendar hold descriptions
     * Individual subscribers choose to view immediate family, 1st cousins, my generation only
@@ -45,6 +45,9 @@ Create a non-profit endeavor to help large large families stay in touch with ano
 * Notification information added to the tree
     * Notify users when their contact information is added to the tree, and allow them to respond to opt out/adjust preferences
     * Show when the users are marked as private to prevent double adding
+* Community groups for school/clubs
+    * Currently, Tucker has to get everyone's information
+    * Having a public link to contribute your personal information, with moderated access to join and view the information
 
 ## Monetization
 * Offer "Event Planning Package" with additional features
@@ -62,3 +65,4 @@ Create a non-profit endeavor to help large large families stay in touch with ano
 * [celebrationtravel.com](https://www.celebrationtravel.com/celebration-types/destination-family-reunions)
 * [partylabz.com](https://www.partylabz.com/event-types/family-reunions)
 * [planmyreunions.com](https://www.planmyreunions.com/)
+* [rsvpify.com](https://rsvpify.com/private-events/)
