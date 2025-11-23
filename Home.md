@@ -48,6 +48,7 @@ Create a non-profit endeavor to help large large families stay in touch with ano
 * Community groups for school/clubs
     * Currently, Tucker has to get everyone's information
     * Having a public link to contribute your personal information, with moderated access to join and view the information
+* Automation platform integration (zapier, etc...)
 
 ## Monetization
 * Offer "Event Planning Package" with additional features
@@ -66,4 +67,5 @@ Create a non-profit endeavor to help large large families stay in touch with ano
 * [partylabz.com](https://www.partylabz.com/event-types/family-reunions)
 * [planmyreunions.com](https://www.planmyreunions.com/)
 * [rsvpify.com](https://rsvpify.com/private-events/)
-* eventbrite.com
+* [eventbrite.com](https://www.eventbrite.com/organizer/overview/)
+* [signupgenius.com](https://www.signupgenius.com/)
