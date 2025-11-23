@@ -27,6 +27,8 @@ Create a non-profit endeavor to help large large families stay in touch with ano
 * Manage end-of-life for family members
     * Track known wills, personal wishes
     * Help organize estate planning and estate distributions
+* Individuals want their privacy respected
+    * Users want to restrict address to a city/state only to some people, and show the full details to others
 
 
 ## Features
@@ -36,12 +38,27 @@ Create a non-profit endeavor to help large large families stay in touch with ano
 * Export iCal personalized feeds of special dates
     * Include links to memories and/or short stories of the individuals in the calendar hold descriptions
     * Individual subscribers choose to view immediate family, 1st cousins, my generation only
-    * Individual subscribers choose which events to include (marriages, 
+    * Individual subscribers choose which events to include (marriages, births, adoptions)
 * Map view of family households, including filters
     * Detail view of household includes list of members known here, contact information, and photos of the family
     * Options to include other items on map: memories, events (marriages, births, residences, etc)
+* Notification information added to the tree
+    * Notify users when their contact information is added to the tree, and allow them to respond to opt out/adjust preferences
+    * Show when the users are marked as private to prevent double adding
 
 ## Monetization
 * Offer "Event Planning Package" with additional features
     * Targeted at family trusts which have money available and need to coordinate efforts across many individuals
+    * Does Family Reunion software exist?
 * Advertising and referrals to product companies (after.com, local mortuaries, event planners, venues, etc...)
+
+## References/Prior Art
+* [myevent.com](https://myevent.com/family-reunions/family-reunion-platform)
+* [reunacy.com](https://reunacy.com/)
+* [familyreunions.com](https://www.familyreunions.com/)
+* [questevents.com](https://questevents.com/blogs/the-latest-from-quest/family-reunion-event-planning-made-easy)
+* [gatheringplus.com](https://gatheringsplus.com/family-reunions/)
+* [familytreemagazine.com](https://familytreemagazine.com/reunions/online-tools-for-family-reunion/)
+* [celebrationtravel.com](https://www.celebrationtravel.com/celebration-types/destination-family-reunions)
+* [partylabz.com](https://www.partylabz.com/event-types/family-reunions)
+* [planmyreunions.com](https://www.planmyreunions.com/)
